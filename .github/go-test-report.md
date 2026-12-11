@@ -8,7 +8,7 @@
 | Passed | 368 |
 | Failed | 0 |
 | Skipped | 0 |
-| Coverage | 95.13% |
+| Coverage | 95.21% |
 | Threshold | 95.00% |
 
 ### Packages
@@ -16,8 +16,8 @@
 | Package | Status | Tests | Failed | Coverage |
 | --- | --- | --- | --- | --- |
 | . | pass | 77 | 0 | 96.43% |
-| cmd/loadtest | pass | 32 | 0 | 95.79% |
-| internal/forward | pass | 50 | 0 | 92.04% |
+| cmd/loadtest | pass | 32 | 0 | 95.03% |
+| internal/forward | pass | 50 | 0 | 93.78% |
 | internal/i18n | pass | 13 | 0 | 96.49% |
 | internal/netutil | pass | 25 | 0 | 98.13% |
 | internal/proxy | pass | 64 | 0 | 95.24% |
